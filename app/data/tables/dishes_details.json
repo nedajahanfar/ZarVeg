@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "description": "A herb-filled omelette packed with parsley, dill, and cilantro — a Nowruz favorite that’s naturally vegetarian.",
+    "ingredients": ["Parsley", "Dill", "Cilantro", "Eggs", "Walnuts", "Garlic"],
+    "howToCook": "Chop herbs finely and mix with beaten eggs, garlic, and walnuts. Fry in oil until golden.",
+    "funFact": "Traditionally served during Persian New Year for its green color symbolizing renewal."
+  },
+  {
+    "id": 2,
+    "description": "A smoky eggplant and tomato dish from northern Iran, made with garlic and sometimes eggs.",
+    "ingredients": ["Eggplant", "Tomato", "Garlic", "Eggs", "Turmeric"],
+    "howToCook": "Roast eggplants until soft, mix with fried garlic and tomatoes, then add eggs and stir until cooked.",
+    "funFact": "Named after a 19th-century governor of Rasht who first created the dish."
+  },
+  {
+    "id": 3,
+    "description": "A thick herb and noodle soup with beans, lentils, and greens, topped with kashk (fermented whey).",
+    "ingredients": ["Noodles", "Beans", "Lentils", "Spinach", "Parsley", "Kashk"],
+    "howToCook": "Cook beans and lentils, add herbs and noodles, then top with fried onion and kashk before serving.",
+    "funFact": "A symbol of good luck, often served on Persian New Year’s Eve."
+  }
+]

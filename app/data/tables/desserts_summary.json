@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Sholeh Zard",
+    "type": "Dessert",
+    "tags": ["Rice", "Saffron", "Sweet"],
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Shole_zard_iranian_saffron_rice_pudding.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Fereni",
+    "type": "Dessert",
+    "tags": ["Milk", "Rice Flour", "Comfort"],
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Fereni.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Ranginak",
+    "type": "Dessert",
+    "tags": ["Dates", "Walnut", "Cinnamon"],
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ranginak.jpg"
+  }
+]

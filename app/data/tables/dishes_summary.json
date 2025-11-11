@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Kuku Sabzi",
+    "type": "Main Dish",
+    "tags": ["Herbs", "Egg-based", "Nowruz"],
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kuku_sabzi.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Mirza Ghasemi",
+    "type": "Main Dish",
+    "tags": ["Eggplant", "Smoky", "Garlic"],
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Mirza_ghasemi_2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Ash Reshteh",
+    "type": "Soup",
+    "tags": ["Soup", "Herbs", "Noodles"],
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ash_reshteh.jpg"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "description": "A fragrant saffron rice pudding sweetened with sugar and flavored with rose water.",
+    "ingredients": ["Rice", "Sugar", "Saffron", "Rose Water", "Cinnamon"],
+    "howToCook": "Boil rice with water until soft, add sugar, saffron, and rose water, and simmer until thick.",
+    "funFact": "Often decorated with almonds and served during religious ceremonies."
+  },
+  {
+    "id": 2,
+    "description": "A smooth pudding made from rice flour and milk, similar to custard.",
+    "ingredients": ["Milk", "Rice Flour", "Sugar", "Cardamom"],
+    "howToCook": "Mix milk and rice flour, heat slowly, add sugar and cardamom until thick and creamy.",
+    "funFact": "Served warm in winter and chilled in summer."
+  },
+  {
+    "id": 3,
+    "description": "A sweet treat of dates filled with walnuts and covered with cinnamon flour.",
+    "ingredients": ["Dates", "Walnuts", "Flour", "Cinnamon", "Butter"],
+    "howToCook": "Roast flour in butter, fill dates with walnuts, and coat with the flour mixture.",
+    "funFact": "A specialty from southern Iran often served with tea."
+  }
+]

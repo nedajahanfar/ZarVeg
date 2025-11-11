@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "description": "Refreshing yogurt dip with diced cucumber and herbs, served cold.",
+    "ingredients": ["Yogurt", "Cucumber", "Mint", "Dill", "Salt"],
+    "howToCook": "Mix yogurt with finely chopped cucumber and herbs, chill before serving.",
+    "funFact": "A staple in Iranian summer meals."
+  },
+  {
+    "id": 2,
+    "description": "Northern Iranian olives marinated with pomegranate molasses, garlic, and walnuts.",
+    "ingredients": ["Olives", "Pomegranate Molasses", "Walnuts", "Garlic"],
+    "howToCook": "Blend walnuts and garlic, mix with molasses and olives, and let rest overnight.",
+    "funFact": "Originates from Gilan province."
+  },
+  {
+    "id": 3,
+    "description": "A yogurt-based dip with sautéed spinach and garlic.",
+    "ingredients": ["Spinach", "Yogurt", "Garlic", "Salt", "Pepper"],
+    "howToCook": "Sauté spinach and garlic, mix with yogurt, and serve chilled or warm.",
+    "funFact": null
+  }
+]

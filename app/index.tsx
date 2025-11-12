@@ -1,9 +1,12 @@
 import { Text, View } from "react-native";
+import Layout from "./components/Layout";
 
-export default function Index() {
+export default function HomeScreen() {
   return (
-    <View className="flex-1 justify-center items-center">
-      <Text className="text-5xl text-darkgreen">WELCOME</Text>
-    </View>
+    <Layout>
+      <View className="flex-1 items-center justify-center">
+        <Text className="text-lg text-pink-700">Welcome to Zarveg 🌸</Text>
+      </View>
+    </Layout>
   );
 }

@@ -1,7 +1,55 @@
 import { View, Text, Image, ScrollView, Linking } from "react-native";
 import Layout from "../components/Layout";
+import { useLang } from "../context/LanguageContext";
 
 export default function AboutScreen() {
+  const { lang } = useLang();
+
+  const t = {
+    title: lang === "it" ? "Chi è l'Autrice" : "About the Author",
+
+    paragraph: lang === "it"
+      ? `Ciao a tutti! Sono Aida — una sviluppatrice front-end e la creatrice di ZarVeg.
+Questo progetto è il mio progetto finale del corso CS50 di Harvard e nasce da un’idea molto personale.
+
+Sono iraniana, e nella mia cultura abbiamo tantissimi piatti vegetariani ricchi e deliziosi.
+Quando sono diventata vegetariana, ho cercato ricette persiane vegetariane… ma la maggior parte dei risultati erano piatti indiani. Trovare quelli persiani era sorprendentemente difficile.
+Così ho deciso di creare la mia raccolta di ricette vegetariane persiane.
+
+Il nome "ZarVeg" viene da due parti:
+“Zar / Zarin” significa *dorato*,
+e “Veg” sta per *vegetale*.
+Insieme significano “Verdura Dorata” — ed è per questo che il logo è una foglia dorata.
+
+Il design dell’app è ispirato ad un progetto turistico su cui ho lavorato, e questa sezione riprende lo stile del mio profilo Dev.to — con un'immagine circolare in evidenza sopra una card pulita e bianca.
+
+L’app è disponibile anche in italiano!
+Vivo in Italia, e molte persone intorno a me erano curiose di provare la cucina persiana — quindi… voilà! 💛
+
+Spero che ti divertirai ad esplorare queste ricette!`
+      : `Hey everyone! I’m Aida — a front-end developer and the creator of ZarVeg.
+This project is my final project for Harvard’s CS50 course and it comes from a very personal place.
+
+I’m Iranian, and in my culture we have many rich and delicious vegetarian dishes.
+When I became vegetarian myself, I searched for Persian vegetarian recipes… but most results were Indian dishes, and finding Persian ones was surprisingly difficult.
+So I decided to create my own vegetarian recipe collection.
+
+The name "ZarVeg" comes from two parts:
+"Zar / Zarin" meaning *golden*,
+and "Veg" for *vegetable*.
+Together they mean “Golden Vegetable” — which is why the logo is a golden leaf.
+
+The design of the app is inspired by a tourism project I worked on, and this section is styled after my Dev.to profile — with a floating circular picture above a clean white card.
+
+The app is also fully available in Italian!
+I live in Italy, and many of my wonderful Italian friends were curious to try Persian cuisine — so… voilà! 💛
+
+I hope you enjoy exploring these recipes!`,
+
+    devto: lang === "it" ? "profilo Dev.to" : "Dev.to profile",
+    github: lang === "it" ? "Qui trovi la repository GitHub pubblica di ZarVeg." : "View the public GitHub repository for ZarVeg here."
+  };
+
   return (
     <Layout>
       <ScrollView
@@ -22,53 +70,23 @@ export default function AboutScreen() {
           <View className="mt-20" />
 
           <Text className="text-darkgreen text-2xl font-semibold mt-2">
-            About the Author
+            {t.title}
           </Text>
-
 
           <View className="h-px bg-lightgreen/40 w-3/4 my-4" />
 
           <Text className="text-darkgreen text-base text-center leading-6 px-4">
-
-            Hey everyone! I’m <Text className="font-bold">Aida</Text> — a 
-            front-end developer and the creator of <Text className="font-bold">ZarVeg</Text>. 
-            This project is my final project for <Text className="font-bold">Harvard’s CS50</Text> course 
-            and it comes from a very personal place.
+            {t.paragraph}
 
             {"\n\n"}
 
-            I’m Iranian, and in my culture we have many rich and delicious 
-            <Text className="font-bold"> vegetarian dishes</Text>.  
-            When I became vegetarian myself, I searched for Persian vegetarian recipes…  
-            but most results were Indian dishes, and finding Persian ones was surprisingly 
-            difficult.  
-            So I decided to create my own <Text className="font-bold">vegetarian recipe collection</Text>.
+            <Text
+              className="font-bold underline text-medgreen"
+              onPress={() => Linking.openURL("https://dev.to/nedajahanfar")}
+            >
+              {t.devto}
+            </Text>
 
-            {"\n\n"}
-
-            The name <Text className="font-bold">ZarVeg</Text> comes from two parts:  
-            <Text className="font-bold">Zar / Zarin</Text> meaning *golden*,  
-            and <Text className="font-bold">Veg</Text> for *vegetable*.  
-            Together they mean <Text className="font-bold italic">“Golden Vegetable”</Text> —  
-            which is why the logo is a golden leaf.
-
-            {"\n\n"}
-
-            The design of the app is inspired by a tourism project I worked on,  
-            and this section is styled after my{" "}
-            <Text className="font-bold underline text-medgreen" onPress={() => Linking.openURL("https://dev.to/nedajahanfar")}>
-              Dev.to profile
-            </Text>{" "}
-            — with a floating circular picture above a clean white card.
-            {"\n\n"}
-
-            The app is also fully available in Italian!  
-            I live in Italy, and many of my wonderful Italian friends were curious 
-            to try Persian cuisine — so… voilà! 💛
-
-            {"\n\n"}
-
-            I hope you enjoy exploring these recipes!
             {"\n\n"}
 
             <Text
@@ -77,7 +95,7 @@ export default function AboutScreen() {
                 Linking.openURL("https://github.com/nedajahanfar/ZarVeg")
               }
             >
-              View the public GitHub repository for ZarVeg here.
+              {t.github}
             </Text>
           </Text>
 

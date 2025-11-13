@@ -2,9 +2,16 @@ import { ScrollView } from "react-native";
 import Layout from "./components/Layout";
 import CategoryCard from "./components/cards/CategoryCard";
 import { router } from "expo-router";
+import { useLang } from "./context/LanguageContext";
 
 export default function HomeScreen() {
-;
+  const { lang } = useLang();
+
+  const t = {
+    dishes: lang === "it" ? "Piatti" : "Dishes",
+    sides: lang === "it" ? "Contorni" : "Side Dishes",
+    desserts: lang === "it" ? "Dolci" : "Desserts",
+  };
 
   return (
     <Layout>
@@ -13,22 +20,23 @@ export default function HomeScreen() {
         showsVerticalScrollIndicator={false}
       >
         <CategoryCard
-          title="Dishes"
+          title={t.dishes}
           image={require("../assets/categories/dish.jpg")}
           onPress={() => router.push("/dishes")}
         />
+
         <CategoryCard
-          title="Side Dishes"
+          title={t.sides}
           image={require("../assets/categories/sidedish.jpg")}
-          onPress={() => router.push("sides" as any )}
+          onPress={() => router.push("/sides")}
         />
+
         <CategoryCard
-          title="Desserts"
+          title={t.desserts}
           image={require("../assets/categories/dessert.jpg")}
-          onPress={() => router.push("/desserts" as any)}
+          onPress={() => router.push("/desserts")}
         />
       </ScrollView>
     </Layout>
   );
 }
-

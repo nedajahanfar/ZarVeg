@@ -6,7 +6,13 @@
     "description": "A refreshing yogurt and cucumber dip, perfect with rice dishes or as a light snack. Cool, creamy, and full of herbs.",
     "ingredients": ["Yogurt", "Cucumber", "Dried mint", "Raisins", "Walnuts", "Salt"],
     "howToCook": "Chop the cucumbers finely, mix them with yogurt, dried mint, salt, and crushed walnuts. Add raisins for sweetness if you like.",
-    "funFact": "In summer, some families add rose petals on top — just for beauty!"
+    "funFact": "In summer, some families add rose petals on top — just for beauty!",
+    "it": {
+      "description": "Una salsa rinfrescante di yogurt e cetriolo, perfetta con piatti di riso o come spuntino leggero. Fresca, cremosa e piena di erbe.",
+      "ingredients": ["Yogurt", "Cetriolo", "Menta essiccata", "Uvetta", "Noci", "Sale"],
+      "howToCook": "Trita finemente i cetrioli e mescolali con yogurt, menta essiccata, sale e noci tritate. Aggiungi l’uvetta se ti piace un tocco di dolcezza.",
+      "funFact": "D'estate alcune famiglie aggiungono petali di rosa sopra — solo per bellezza!"
+    }
   },
   {
     "id": 2,
@@ -15,7 +21,13 @@
     "description": "A flavorful marinated olive dish from northern Iran, made with pomegranate molasses, walnuts, and fragrant herbs.",
     "ingredients": ["Green olives", "Walnuts", "Pomegranate paste", "Garlic", "Mint", "Cilantro"],
     "howToCook": "Blend walnuts, garlic, herbs, and pomegranate paste into a thick mixture. Mix with olives and chill before serving.",
-    "funFact": "People in Gilan serve this with fish, but vegetarians eat it as a spread on bread!"
+    "funFact": "People in Gilan serve this with fish, but vegetarians eat it as a spread on bread!",
+    "it": {
+      "description": "Olive marinate tipiche del nord dell’Iran, condite con melassa di melograno, noci ed erbe profumate.",
+      "ingredients": ["Olive verdi", "Noci", "Melassa di melograno", "Aglio", "Menta", "Coriandolo"],
+      "howToCook": "Frulla noci, aglio, erbe e melassa di melograno fino a ottenere una crema densa. Mescola con le olive e lascia riposare in frigo.",
+      "funFact": "A Gilan si servono con il pesce, ma i vegetariani le spalmano sul pane!"
+    }
   },
   {
     "id": 3,
@@ -24,7 +36,13 @@
     "description": "A creamy spinach and yogurt dip with garlic. Light, healthy, and delicious as a spread or side dish.",
     "ingredients": ["Spinach", "Yogurt", "Garlic", "Salt", "Pepper"],
     "howToCook": "Cook spinach until soft, chop it, then mix with yogurt and crushed garlic. Season and chill.",
-    "funFact": "Borani dishes date back to the Sassanid Empire — that’s over 1,400 years ago!"
+    "funFact": "Borani dishes date back to the Sassanid Empire — that’s over 1,400 years ago!",
+    "it": {
+      "description": "Una crema di spinaci e yogurt con aglio. Leggera, salutare e deliziosa come antipasto o contorno.",
+      "ingredients": ["Spinaci", "Yogurt", "Aglio", "Sale", "Pepe"],
+      "howToCook": "Cuoci gli spinaci finché sono morbidi, tritali e mescolali con yogurt e aglio schiacciato. Aggiusta di sale e lascia raffreddare.",
+      "funFact": "I piatti 'borani' risalgono all’Impero Sasanide — più di 1400 anni fa!"
+    }
   },
   {
     "id": 4,
@@ -33,7 +51,13 @@
     "description": "Mixed pickled vegetables soaked in vinegar and herbs. A tangy, crunchy classic found on nearly every Iranian table.",
     "ingredients": ["Carrots", "Cauliflower", "Garlic", "Celery", "Vinegar", "Spices"],
     "howToCook": "Chop vegetables, pack tightly in a jar, add garlic and spices, then fill with vinegar. Let rest for weeks.",
-    "funFact": "Some families make a giant jar of torshi that lasts for years — it gets better with age!"
+    "funFact": "Some families make a giant jar of torshi that lasts for years — it gets better with age!",
+    "it": {
+      "description": "Verdure miste in salamoia immerse in aceto ed erbe. Croccanti e acidule, sono un classico della tavola iraniana.",
+      "ingredients": ["Carote", "Cavolfiore", "Aglio", "Sedano", "Aceto", "Spezie"],
+      "howToCook": "Taglia le verdure, inseriscile in un barattolo con aglio e spezie, poi copri con aceto. Lascia riposare per settimane.",
+      "funFact": "Alcune famiglie preparano enormi barattoli di torshi che durano anni — e migliorano col tempo!"
+    }
   },
   {
     "id": 5,
@@ -42,7 +66,13 @@
     "description": "A fresh herb platter served with almost every meal — simple, vibrant, and incredibly healthy.",
     "ingredients": ["Basil", "Mint", "Parsley", "Radish", "Green onion", "Feta cheese", "Walnuts"],
     "howToCook": "Wash herbs, arrange them neatly with radishes and walnuts. Serve with bread and cheese.",
-    "funFact": "Iranians call this 'the simplest salad' — but meals feel empty without it!"
+    "funFact": "Iranians call this 'the simplest salad' — but meals feel empty without it!",
+    "it": {
+      "description": "Un piatto di erbe fresche servito con quasi ogni pasto — semplice, vivace e molto salutare.",
+      "ingredients": ["Basilico", "Menta", "Prezzemolo", "Ravanelli", "Cipollotti", "Formaggio feta", "Noci"],
+      "howToCook": "Lava le erbe e disponile con ravanelli e noci. Servi con pane e formaggio.",
+      "funFact": "Gli iraniani lo chiamano 'l’insalata più semplice' — ma senza sembra che manchi qualcosa!"
+    }
   },
   {
     "id": 6,
@@ -51,7 +81,13 @@
     "description": "A warm, cozy zucchini dip topped with kashk and fried mint. Comforting and full of flavor.",
     "ingredients": ["Zucchini", "Onion", "Garlic", "Mint", "Kashk", "Turmeric"],
     "howToCook": "Sauté onions and garlic, add sliced zucchini and turmeric, cook until soft, then mash and top with kashk and fried mint.",
-    "funFact": "This is the vegetarian sister of 'kashk-e bademjan' — just as tasty!"
+    "funFact": "This is the vegetarian sister of 'kashk-e bademjan' — just as tasty!",
+    "it": {
+      "description": "Una crema calda e avvolgente di zucchine, con kashk e menta fritta. Saporita e confortante.",
+      "ingredients": ["Zucchine", "Cipolla", "Aglio", "Menta", "Kashk", "Curcuma"],
+      "howToCook": "Soffriggi cipolla e aglio, aggiungi le zucchine e la curcuma, cuoci finché non diventano morbide, poi schiaccia e completa con kashk e menta fritta.",
+      "funFact": "È la 'sorella vegetariana' del kashk-e bademjan — altrettanto deliziosa!"
+    }
   },
   {
     "id": 7,
@@ -60,7 +96,13 @@
     "description": "A creamy Middle Eastern chickpea dip that is popular all over Iran too — healthy and full of protein.",
     "ingredients": ["Chickpeas", "Tahini", "Garlic", "Lemon", "Olive oil"],
     "howToCook": "Blend chickpeas, tahini, garlic, lemon, and salt until smooth. Drizzle with olive oil.",
-    "funFact": "Some Iranians decorate hummus with sumac, turning it pinkish-red!"
+    "funFact": "Some Iranians decorate hummus with sumac, turning it pinkish-red!",
+    "it": {
+      "description": "Una crema di ceci del Medio Oriente molto amata anche in Iran — sana e ricca di proteine.",
+      "ingredients": ["Ceci", "Tahina", "Aglio", "Limone", "Olio d'oliva"],
+      "howToCook": "Frulla ceci, tahina, aglio, limone e sale fino a ottenere una crema liscia. Completa con un filo d’olio.",
+      "funFact": "Alcuni iraniani decorano l’hummus con il sommacco, che gli dona un colore rosato!"
+    }
   },
   {
     "id": 8,
@@ -69,6 +111,12 @@
     "description": "A yogurt and roasted eggplant dip that’s creamy, smoky, and perfect with bread.",
     "ingredients": ["Eggplant", "Yogurt", "Garlic", "Mint", "Salt"],
     "howToCook": "Roast eggplants until soft, mash, then mix with yogurt and garlic. Add fried mint on top.",
-    "funFact": "In some regions, they add caramelized onions to make it sweeter."
+    "funFact": "In some regions, they add caramelized onions to make it sweeter.",
+    "it": {
+      "description": "Una crema di yogurt e melanzane arrostite, cremosa e leggermente affumicata. Perfetta con il pane.",
+      "ingredients": ["Melanzane", "Yogurt", "Aglio", "Menta", "Sale"],
+      "howToCook": "Arrostisci le melanzane finché non diventano morbide, schiacciale e mescolale con yogurt e aglio. Completa con menta fritta.",
+      "funFact": "In alcune regioni aggiungono cipolle caramellate per renderla più dolce."
+    }
   }
 ]

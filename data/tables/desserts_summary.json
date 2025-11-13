@@ -4,55 +4,95 @@
     "name": "Sholeh Zard",
     "type": "Dessert",
     "tags": ["Rice", "Saffron", "Sweet"],
-    "search_query": "Sholeh Zard Persian saffron rice pudding"
+    "search_query": "Sholeh Zard Persian saffron rice pudding",
+    "it": {
+      "name": "Sholeh Zard",
+      "type": "Dolce",
+      "tags": ["Riso", "Zafferano", "Dolce"]
+    }
   },
   {
     "id": 2,
     "name": "Fereni",
     "type": "Dessert",
     "tags": ["Milk", "Soft", "Comfort"],
-    "search_query": "Fereni Persian milk pudding"
+    "search_query": "Fereni Persian milk pudding",
+    "it": {
+      "name": "Fereni",
+      "type": "Dolce",
+      "tags": ["Latte", "Morbido", "Confort"]
+    }
   },
   {
     "id": 3,
     "name": "Ranginak",
     "type": "Dessert",
     "tags": ["Dates", "Walnut", "Cinnamon"],
-    "search_query": "Ranginak Persian date walnut dessert"
+    "search_query": "Ranginak Persian date walnut dessert",
+    "it": {
+      "name": "Ranginak",
+      "type": "Dolce",
+      "tags": ["Datteri", "Noci", "Cannella"]
+    }
   },
   {
     "id": 4,
     "name": "Zoolbia Bamieh",
     "type": "Dessert",
     "tags": ["Sweet", "Fried", "Crunchy"],
-    "search_query": "Zoolbia Bamieh Persian dessert"
+    "search_query": "Zoolbia Bamieh Persian dessert",
+    "it": {
+      "name": "Zoolbia Bamieh",
+      "type": "Dolce",
+      "tags": ["Dolce", "Fritto", "Croccante"]
+    }
   },
   {
     "id": 5,
     "name": "Halva",
     "type": "Dessert",
     "tags": ["Saffron", "Traditional"],
-    "search_query": "Persian Halva saffron dessert"
+    "search_query": "Persian Halva saffron dessert",
+    "it": {
+      "name": "Halva",
+      "type": "Dolce",
+      "tags": ["Zafferano", "Tradizionale"]
+    }
   },
   {
     "id": 6,
     "name": "Masghati",
     "type": "Dessert",
     "tags": ["Rosewater", "Soft", "Sweet"],
-    "search_query": "Masghati Persian rosewater jelly"
+    "search_query": "Masghati Persian rosewater jelly",
+    "it": {
+      "name": "Masghati",
+      "type": "Dolce",
+      "tags": ["Acqua di rose", "Morbido", "Dolce"]
+    }
   },
   {
     "id": 7,
     "name": "Bastani Sonnati",
     "type": "Dessert",
     "tags": ["Saffron", "Pistachio", "Rosewater"],
-    "search_query": "Bastani Sonnati Persian saffron ice cream"
+    "search_query": "Bastani Sonnati Persian saffron ice cream",
+    "it": {
+      "name": "Bastani Sonnati",
+      "type": "Gelato Tradizionale",
+      "tags": ["Zafferano", "Pistacchio", "Acqua di rose"]
+    }
   },
   {
     "id": 8,
     "name": "Shir Berenj",
     "type": "Dessert",
     "tags": ["Milk", "Rice", "Traditional"],
-    "search_query": "Shir Berenj Persian rice pudding"
+    "search_query": "Shir Berenj Persian rice pudding",
+    "it": {
+      "name": "Shir Berenj",
+      "type": "Dolce",
+      "tags": ["Latte", "Riso", "Tradizionale"]
+    }
   }
 ]

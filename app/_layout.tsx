@@ -1,6 +1,11 @@
 import { Stack } from "expo-router";
-import "./globals.css"
+import "./globals.css";
+import { LanguageProvider } from "./context/LanguageContext";
 
 export default function RootLayout() {
-  return <Stack />;
+  return (
+    <LanguageProvider>
+      <Stack />
+    </LanguageProvider>
+  );
 }

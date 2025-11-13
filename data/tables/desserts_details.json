@@ -6,7 +6,13 @@
     "description": "A fragrant saffron rice pudding, bright yellow and decorated with cinnamon. Sweet, silky, and comforting.",
     "ingredients": ["Rice", "Sugar", "Saffron", "Rosewater", "Butter", "Cinnamon"],
     "howToCook": "Cook rice until soft, add sugar and saffron, then mix in butter and rosewater. Decorate with cinnamon patterns.",
-    "funFact": "Families often write names or meaningful shapes on top using cinnamon!"
+    "funFact": "Families often write names or meaningful shapes on top using cinnamon!",
+    "it": {
+      "description": "Un budino di riso profumato allo zafferano, di un giallo brillante e decorato con cannella. Dolce, vellutato e confortante.",
+      "ingredients": ["Riso", "Zucchero", "Zafferano", "Acqua di rose", "Burro", "Cannella"],
+      "howToCook": "Cuoci il riso fino a quando è morbido, aggiungi zucchero e zafferano, poi incorpora burro e acqua di rose. Decora con disegni di cannella.",
+      "funFact": "Le famiglie spesso scrivono nomi o disegni significativi sopra usando la cannella!"
+    }
   },
   {
     "id": 2,
@@ -15,7 +21,13 @@
     "description": "A soft, creamy milk pudding thickened with rice flour. Simple, warm, nostalgic.",
     "ingredients": ["Milk", "Rice flour", "Sugar", "Rosewater"],
     "howToCook": "Mix rice flour and milk, cook until thick, sweeten with sugar and rosewater, serve warm.",
-    "funFact": "Many Iranians eat fereni when they’re sick — it’s the ultimate comfort dessert."
+    "funFact": "Many Iranians eat fereni when they’re sick — it’s the ultimate comfort dessert.",
+    "it": {
+      "description": "Un budino di latte morbido e cremoso addensato con farina di riso. Semplice, caldo e nostalgico.",
+      "ingredients": ["Latte", "Farina di riso", "Zucchero", "Acqua di rose"],
+      "howToCook": "Mescola farina di riso e latte, cuoci fino a quando si addensa, aggiungi zucchero e acqua di rose. Servi caldo.",
+      "funFact": "Molti iraniani mangiano il fereni quando non stanno bene — è il dolce più confortante di tutti."
+    }
   },
   {
     "id": 3,
@@ -24,7 +36,13 @@
     "description": "A date and walnut dessert topped with toasted flour and cinnamon. Rich, soft, and melt-in-your-mouth.",
     "ingredients": ["Dates", "Walnuts", "Flour", "Butter", "Cinnamon"],
     "howToCook": "Stuff dates with walnuts, toast flour in butter until golden, pour over the dates, top with cinnamon.",
-    "funFact": "It’s extremely popular in southern Iran, especially in warm climates."
+    "funFact": "It’s extremely popular in southern Iran, especially in warm climates.",
+    "it": {
+      "description": "Un dessert di datteri e noci ricoperto da farina tostata e cannella. Ricco, morbido e che si scioglie in bocca.",
+      "ingredients": ["Datteri", "Noci", "Farina", "Burro", "Cannella"],
+      "howToCook": "Riempi i datteri con le noci, tosta la farina nel burro finché diventa dorata, versa sui datteri e completa con cannella.",
+      "funFact": "È molto popolare nel sud dell’Iran, soprattutto nelle regioni calde."
+    }
   },
   {
     "id": 4,
@@ -33,7 +51,13 @@
     "description": "Crispy fried pastries dipped in saffron syrup — sweet, crunchy, and addictive.",
     "ingredients": ["Flour", "Cornstarch", "Sugar syrup", "Saffron", "Oil"],
     "howToCook": "Fry zooqlia and bamieh until crisp, then soak in saffron syrup.",
-    "funFact": "Iranian families buy kilograms of this dessert during Ramadan!"
+    "funFact": "Iranian families buy kilograms of this dessert during Ramadan!",
+    "it": {
+      "description": "Dolcetti fritti croccanti immersi in sciroppo allo zafferano — dolci, fragranti e irresistibili.",
+      "ingredients": ["Farina", "Amido di mais", "Sciroppo di zucchero", "Zafferano", "Olio"],
+      "howToCook": "Friggi zoolbia e bamieh finché non diventano croccanti, poi immergili nello sciroppo allo zafferano.",
+      "funFact": "Le famiglie iraniane ne comprano chili interi durante il Ramadan!"
+    }
   },
   {
     "id": 5,
@@ -42,7 +66,13 @@
     "description": "A rich, warm, sweet saffron dessert made by toasting flour in butter. Deep and delicious.",
     "ingredients": ["Flour", "Butter", "Sugar syrup", "Saffron", "Rosewater"],
     "howToCook": "Toast flour in butter until golden, add warm saffron syrup, stir until it becomes a soft dough.",
-    "funFact": "Every city in Iran has its own halva style — some lighter, some darker!"
+    "funFact": "Every city in Iran has its own halva style — some lighter, some darker!",
+    "it": {
+      "description": "Un dolce caldo e avvolgente allo zafferano, preparato tostando la farina nel burro. Ricco e delizioso.",
+      "ingredients": ["Farina", "Burro", "Sciroppo di zucchero", "Zafferano", "Acqua di rose"],
+      "howToCook": "Tosta la farina nel burro finché non diventa dorata, aggiungi lo sciroppo allo zafferano e mescola fino a ottenere un impasto morbido.",
+      "funFact": "Ogni città in Iran ha la sua versione di halva — alcune più chiare, altre molto scure!"
+    }
   },
   {
     "id": 6,
@@ -51,7 +81,13 @@
     "description": "A delicate rosewater jelly with pistachios — soft, shiny, and lightly sweet.",
     "ingredients": ["Cornstarch", "Sugar", "Water", "Rosewater", "Pistachios"],
     "howToCook": "Cook cornstarch with sugar and water until thick, then add rosewater and pistachios.",
-    "funFact": "Shiraz city is famous for the most beautiful Masghati blocks."
+    "funFact": "Shiraz city is famous for the most beautiful Masghati blocks.",
+    "it": {
+      "description": "Una gelatina delicata all’acqua di rose con pistacchi — morbida, lucida e leggermente dolce.",
+      "ingredients": ["Amido di mais", "Zucchero", "Acqua", "Acqua di rose", "Pistacchi"],
+      "howToCook": "Cuoci amido di mais con acqua e zucchero finché non si addensa, poi aggiungi acqua di rose e pistacchi.",
+      "funFact": "La città di Shiraz è famosa per i blocchi di Masghati più belli."
+    }
   },
   {
     "id": 7,
@@ -60,7 +96,13 @@
     "description": "The classic Persian saffron ice cream with pistachios and stretchy texture.",
     "ingredients": ["Milk", "Cream", "Saffron", "Sugar", "Pistachios", "Rosewater"],
     "howToCook": "Simmer milk with saffron and sugar, freeze while mixing to get stretchy texture, add pistachios.",
-    "funFact": "Traditionally served sandwich-style between two wafers!"
+    "funFact": "Traditionally served sandwich-style between two wafers!",
+    "it": {
+      "description": "Il classico gelato persiano allo zafferano con pistacchi e consistenza elastica.",
+      "ingredients": ["Latte", "Panna", "Zafferano", "Zucchero", "Pistacchi", "Acqua di rose"],
+      "howToCook": "Fai sobbollire il latte con zafferano e zucchero, poi congela mescolando per ottenere la consistenza elastica. Aggiungi i pistacchi.",
+      "funFact": "Tradizionalmente viene servito dentro due cialde, come un panino gelato!"
+    }
   },
   {
     "id": 8,
@@ -69,6 +111,12 @@
     "description": "A soft, creamy rice pudding with milk and a touch of rosewater.",
     "ingredients": ["Rice", "Milk", "Sugar", "Rosewater"],
     "howToCook": "Simmer rice in milk until very soft, then sweeten and add rosewater.",
-    "funFact": "Some people eat it warm, others chilled — both are amazing!"
+    "funFact": "Some people eat it warm, others chilled — both are amazing!",
+    "it": {
+      "description": "Un budino di riso cremoso preparato con latte e un tocco di acqua di rose.",
+      "ingredients": ["Riso", "Latte", "Zucchero", "Acqua di rose"],
+      "howToCook": "Cuoci il riso nel latte finché non diventa molto morbido, poi aggiungi zucchero e acqua di rose.",
+      "funFact": "C’è chi lo mangia caldo e chi freddo — entrambi i modi sono deliziosi!"
+    }
   }
 ]

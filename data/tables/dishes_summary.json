@@ -4,62 +4,107 @@
     "name": "Kuku Sabzi",
     "type": "Main Dish",
     "tags": ["Herbs", "Egg-based", "Nowruz", "Easy"],
-    "search_query": "Kuku Sabzi Persian vegetarian dish"
+    "search_query": "Kuku Sabzi Persian vegetarian dish",
+    "it": {
+      "name": "Kuku Sabzi",
+      "type": "Piatto Principale",
+      "tags": ["Erbe", "A base di uova", "Nowruz", "Facile"]
+    }
   },
   {
     "id": 2,
     "name": "Mirza Ghasemi",
     "type": "Main Dish",
     "tags": ["Eggplant", "Smoky", "Garlic", "Recommended"],
-    "search_query": "Mirza Ghasemi Persian dish"
+    "search_query": "Mirza Ghasemi Persian dish",
+    "it": {
+      "name": "Mirza Ghasemi",
+      "type": "Piatto Principale",
+      "tags": ["Melanzane", "Affumicato", "Aglio", "Consigliato"]
+    }
   },
   {
     "id": 3,
     "name": "Ash Reshteh",
     "type": "Soup",
     "tags": ["Soup", "Herbs", "Noodles", "Recommended"],
-    "search_query": "Ash Reshteh Persian soup"
+    "search_query": "Ash Reshteh Persian soup",
+    "it": {
+      "name": "Ash Reshteh",
+      "type": "Zuppa",
+      "tags": ["Zuppa", "Erbe", "Noodles", "Consigliato"]
+    }
   },
   {
     "id": 4,
     "name": "Kashk-e Bademjan",
     "type": "Appetizer",
     "tags": ["Eggplant", "Walnut", "Kashk"],
-    "search_query": "Kashk-e Bademjan Persian appetizer"
+    "search_query": "Kashk-e Bademjan Persian appetizer",
+    "it": {
+      "name": "Kashk-e Bademjan",
+      "type": "Antipasto",
+      "tags": ["Melanzane", "Noci", "Kashk"]
+    }
   },
   {
     "id": 5,
     "name": "Adasi",
     "type": "Main Dish",
     "tags": ["Lentil", "Comfort", "Easy"],
-    "search_query": "Adasi Persian lentil stew"
+    "search_query": "Adasi Persian lentil stew",
+    "it": {
+      "name": "Adasi",
+      "type": "Piatto Principale",
+      "tags": ["Lenticchie", "Confortante", "Facile"]
+    }
   },
-    {
+  {
     "id": 6,
     "name": "Dal Adas",
     "type": "Main Dish",
     "tags": ["Lentil", "Spicy", "Quick"],
-    "search_query": "Dal Adas Persian lentil curry"
+    "search_query": "Dal Adas Persian lentil curry",
+    "it": {
+      "name": "Dal Adas",
+      "type": "Piatto Principale",
+      "tags": ["Lenticchie", "Piccante", "Veloce"]
+    }
   },
   {
     "id": 7,
     "name": "Kuku Sibzamini",
     "type": "Snack",
     "tags": ["Potato", "Pan-fried", "Street Food"],
-    "search_query": "Kuku Sibzamini Persian potato patties"
+    "search_query": "Kuku Sibzamini Persian potato patties",
+    "it": {
+      "name": "Kuku Sibzamini",
+      "type": "Snack",
+      "tags": ["Patate", "Fritto in padella", "Street Food"]
+    }
   },
   {
     "id": 8,
     "name": "Vegetable Kotlet",
     "type": "Main Dish",
     "tags": ["Vegetarian", "Cutlet", "Quick"],
-    "search_query": "Persian vegetable kotlet Iranian"
+    "search_query": "Persian vegetable kotlet Iranian",
+    "it": {
+      "name": "Kotlet di Verdure",
+      "type": "Piatto Principale",
+      "tags": ["Vegetariano", "Cotoletta", "Veloce"]
+    }
   },
   {
     "id": 9,
     "name": "Tahchin (Vegetarian)",
     "type": "Rice Dish",
     "tags": ["Saffron", "Rice", "Oven"],
-    "search_query": "Vegetarian Tahchin Persian saffron rice cake"
+    "search_query": "Vegetarian Tahchin Persian saffron rice cake",
+    "it": {
+      "name": "Tahchin (Vegetariano)",
+      "type": "Piatto di Riso",
+      "tags": ["Zafferano", "Riso", "Forno"]
+    }
   }
 ]

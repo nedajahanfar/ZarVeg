@@ -4,55 +4,95 @@
     "name": "Mast-o-Khiar",
     "type": "Side Dish",
     "tags": ["Yogurt", "Cucumber", "Herbs"],
-    "search_query": "Mast o Khiar Persian yogurt cucumber dish"
+    "search_query": "Mast o Khiar Persian yogurt cucumber dish",
+    "it": {
+      "name": "Mast-o-Khiar",
+      "type": "Contorno",
+      "tags": ["Yogurt", "Cetriolo", "Erbe"]
+    }
   },
   {
     "id": 2,
     "name": "Zeytoon Parvardeh",
     "type": "Appetizer",
     "tags": ["Olive", "Walnut", "Pomegranate"],
-    "search_query": "Zeytoon Parvardeh Persian marinated olives"
+    "search_query": "Zeytoon Parvardeh Persian marinated olives",
+    "it": {
+      "name": "Zeytoon Parvardeh",
+      "type": "Antipasto",
+      "tags": ["Olive", "Noci", "Melograno"]
+    }
   },
   {
     "id": 3,
     "name": "Borani Esfenaj",
     "type": "Side Dish",
     "tags": ["Spinach", "Yogurt", "Garlic"],
-    "search_query": "Borani Esfenaj Persian spinach yogurt dip"
+    "search_query": "Borani Esfenaj Persian spinach yogurt dip",
+    "it": {
+      "name": "Borani Esfenaj",
+      "type": "Contorno",
+      "tags": ["Spinaci", "Yogurt", "Aglio"]
+    }
   },
   {
     "id": 4,
     "name": "Torshi",
     "type": "Side Dish",
     "tags": ["Pickles", "Sour"],
-    "search_query": "Torshi Persian pickles"
+    "search_query": "Torshi Persian pickles",
+    "it": {
+      "name": "Torshi",
+      "type": "Contorno",
+      "tags": ["Sottaceti", "Acido"]
+    }
   },
   {
     "id": 5,
     "name": "Sabzi Khordan",
     "type": "Side Dish",
     "tags": ["Herbs", "Fresh"],
-    "search_query": "Sabzi Khordan Persian fresh herb platter"
+    "search_query": "Sabzi Khordan Persian fresh herb platter",
+    "it": {
+      "name": "Sabzi Khordan",
+      "type": "Contorno",
+      "tags": ["Erbe", "Fresco"]
+    }
   },
   {
     "id": 6,
     "name": "Kashk-o-Kadoo",
     "type": "Side Dish",
     "tags": ["Zucchini", "Kashk", "Garlic"],
-    "search_query": "Kashk o Kadoo Persian zucchini kashk"
+    "search_query": "Kashk o Kadoo Persian zucchini kashk",
+    "it": {
+      "name": "Kashk-o-Kadoo",
+      "type": "Contorno",
+      "tags": ["Zucchina", "Kashk", "Aglio"]
+    }
   },
   {
     "id": 7,
     "name": "Hummus",
     "type": "Side Dish",
     "tags": ["Chickpea", "Sesame"],
-    "search_query": "Hummus Middle Eastern dip"
+    "search_query": "Hummus Middle Eastern dip",
+    "it": {
+      "name": "Hummus",
+      "type": "Contorno",
+      "tags": ["Ceci", "Sesamo"]
+    }
   },
   {
     "id": 8,
     "name": "Mast-o-Bademjan",
     "type": "Side Dish",
     "tags": ["Eggplant", "Yogurt", "Garlic"],
-    "search_query": "Mast o Bademjan Persian eggplant yogurt"
+    "search_query": "Mast o Bademjan Persian eggplant yogurt",
+    "it": {
+      "name": "Mast-o-Bademjan",
+      "type": "Contorno",
+      "tags": ["Melanzane", "Yogurt", "Aglio"]
+    }
   }
 ]

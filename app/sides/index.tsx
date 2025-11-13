@@ -6,9 +6,11 @@ import ItemCard from "./../components/cards/ItemCard";
 import FilterBar from "./../components/common/FilterBar";
 import sideImages from "../../data/images/sideImages";
 import { router } from "expo-router";
+import { useLang } from "../context/LanguageContext";
 
 export default function SidesScreen() {
   const [selected, setSelected] = useState("All");
+  const { lang } = useLang();
 
   const filteredSides =
     selected === "All"
@@ -29,16 +31,20 @@ export default function SidesScreen() {
           alignItems: "center",
         }}
       >
-        {filteredSides.map((side) => (
-          <ItemCard
-            key={side.id}
-            title={side.name}
-            subtitle={side.type}
-            tags={side.tags}
-            image={sideImages[side.id]}
-            onPress={() => router.push(`/details/sides/${side.id}`)}
-          />
-        ))}
+        {filteredSides.map((side) => {
+          const translated = lang === "it" ? side.it : side;
+
+          return (
+            <ItemCard
+              key={side.id}
+              title={translated.name}
+              subtitle={translated.type}
+              tags={translated.tags}
+              image={sideImages[side.id]}
+              onPress={() => router.push(`/details/sides/${side.id}`)}
+            />
+          );
+        })}
       </ScrollView>
     </Layout>
   );

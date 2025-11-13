@@ -6,7 +6,13 @@
     "description": "A herb-packed Persian omelette made with lots of fresh greens. Light, flavorful, and a Nowruz favorite.",
     "ingredients": ["Parsley", "Dill", "Cilantro", "Eggs", "Walnuts", "Garlic"],
     "howToCook": "Chop the herbs finely and mix them with beaten eggs, garlic, and crushed walnuts. Pour into a pan and fry until golden on both sides.",
-    "funFact": "Its bright green color symbolizes rebirth and is traditionally served at Persian New Year."
+    "funFact": "Its bright green color symbolizes rebirth and is traditionally served at Persian New Year.",
+    "it": {
+      "description": "Una frittata persiana ricca di erbe fresche. Leggera, saporita e un classico del Nowruz.",
+      "ingredients": ["Prezzemolo", "Aneto", "Coriandolo", "Uova", "Noci", "Aglio"],
+      "howToCook": "Trita finemente le erbe e mescolale con uova sbattute, aglio e noci tritate. Versa in padella e friggi fino a ottenere un colore dorato su entrambi i lati.",
+      "funFact": "Il suo colore verde brillante simboleggia la rinascita ed è tradizionalmente servita per il Capodanno Persiano."
+    }
   },
   {
     "id": 2,
@@ -15,7 +21,13 @@
     "description": "A smoky eggplant dish from northern Iran made with roasted eggplant, tomato, and lots of garlic.",
     "ingredients": ["Eggplant", "Tomatoes", "Garlic", "Eggs", "Turmeric"],
     "howToCook": "Roast eggplants until soft, mash them, then mix with fried garlic and tomatoes. Add eggs and stir until combined.",
-    "funFact": "Its creator was a governor in Rasht whose name became the dish’s title."
+    "funFact": "Its creator was a governor in Rasht whose name became the dish’s title.",
+    "it": {
+      "description": "Un piatto affumicato del nord dell'Iran, preparato con melanzane arrostite, pomodoro e tanto aglio.",
+      "ingredients": ["Melanzane", "Pomodori", "Aglio", "Uova", "Curcuma"],
+      "howToCook": "Arrostisci le melanzane finché non diventano morbide, schiacciale e mescolale con aglio soffritto e pomodori. Aggiungi le uova e mescola finché non si rapprendono.",
+      "funFact": "Il piatto prende il nome dal governatore di Rasht che lo inventò."
+    }
   },
   {
     "id": 3,
@@ -24,7 +36,13 @@
     "description": "A comforting herb and noodle soup with beans, lentils, and greens. Finished with fried mint and creamy kashk.",
     "ingredients": ["Noodles", "Beans", "Lentils", "Spinach", "Parsley", "Kashk"],
     "howToCook": "Cook lentils and beans, then add herbs and noodles. Serve topped with caramelized onions, garlic, mint, and kashk.",
-    "funFact": "Often eaten before big life events — from Nowruz to exams — for good luck!"
+    "funFact": "Often eaten before big life events — from Nowruz to exams — for good luck!",
+    "it": {
+      "description": "Una zuppa confortante di erbe, noodles, fagioli e lenticchie. Servita con menta fritta e cremoso kashk.",
+      "ingredients": ["Noodles", "Fagioli", "Lenticchie", "Spinaci", "Prezzemolo", "Kashk"],
+      "howToCook": "Cuoci lenticchie e fagioli, poi aggiungi erbe e noodles. Completa con cipolle caramellate, aglio, menta e kashk.",
+      "funFact": "Si mangia spesso prima di eventi importanti — dal Nowruz agli esami — come portafortuna!"
+    }
   },
   {
     "id": 4,
@@ -33,7 +51,13 @@
     "description": "A creamy eggplant dip topped with kashk, fried mint, and crispy onions. A vegetarian classic.",
     "ingredients": ["Eggplant", "Onion", "Garlic", "Mint", "Kashk"],
     "howToCook": "Fry or roast eggplants, mash them, and mix with garlic. Top with kashk, fried onions, and mint.",
-    "funFact": "This dish varies from region to region — some make it sweet, others extra tangy."
+    "funFact": "This dish varies from region to region — some make it sweet, others extra tangy.",
+    "it": {
+      "description": "Una crema di melanzane con kashk, menta fritta e cipolle croccanti. Un grande classico vegetariano.",
+      "ingredients": ["Melanzane", "Cipolla", "Aglio", "Menta", "Kashk"],
+      "howToCook": "Friggi o arrostisci le melanzane, schiacciale e mescolale con l'aglio. Completa con kashk, cipolle fritte e menta.",
+      "funFact": "La ricetta cambia molto da regione a regione — alcune versioni sono più dolci, altre molto più acidule."
+    }
   },
   {
     "id": 5,
@@ -42,7 +66,13 @@
     "description": "A cozy lentil stew that’s quick, filling, and perfect for breakfast or chilly evenings.",
     "ingredients": ["Lentils", "Turmeric", "Potato", "Butter", "Salt"],
     "howToCook": "Cook lentils with potato and turmeric until soft. Add butter or oil at the end for extra richness.",
-    "funFact": "It’s one of the first dishes Iranian kids learn to cook because it's impossible to mess up!"
+    "funFact": "It’s one of the first dishes Iranian kids learn to cook because it's impossible to mess up!",
+    "it": {
+      "description": "Uno stufato di lenticchie semplice e confortante, perfetto per la colazione o le sere fredde.",
+      "ingredients": ["Lenticchie", "Curcuma", "Patata", "Burro", "Sale"],
+      "howToCook": "Cuoci le lenticchie con patate e curcuma finché non diventano morbide. Aggiungi burro o olio alla fine per renderlo più ricco.",
+      "funFact": "È uno dei primi piatti che imparano a cucinare i bambini iraniani perché è impossibile sbagliare!"
+    }
   },
   {
     "id": 6,
@@ -51,7 +81,13 @@
     "description": "A Persian–Indian fusion lentil curry with a spicy kick and warm flavors.",
     "ingredients": ["Red lentils", "Onion", "Tomato paste", "Chili", "Garlic"],
     "howToCook": "Sauté onions and garlic, add lentils and spices, then simmer until creamy.",
-    "funFact": "This dish is especially popular in southern Iran near the Persian Gulf."
+    "funFact": "This dish is especially popular in southern Iran near the Persian Gulf.",
+    "it": {
+      "description": "Un curry di lenticchie ispirato alla cucina iraniana e indiana, speziato e molto aromatico.",
+      "ingredients": ["Lenticchie rosse", "Cipolla", "Concentrato di pomodoro", "Peperoncino", "Aglio"],
+      "howToCook": "Soffriggi cipolla e aglio, aggiungi le lenticchie e le spezie, poi lascia cuocere finché non diventa cremoso.",
+      "funFact": "È particolarmente diffuso nel sud dell'Iran, vicino al Golfo Persico."
+    }
   },
   {
     "id": 7,
@@ -60,7 +96,13 @@
     "description": "Crispy golden potato patties — the ultimate street food or picnic snack!",
     "ingredients": ["Potatoes", "Eggs", "Turmeric", "Salt", "Pepper"],
     "howToCook": "Mash cooked potatoes, mix with eggs and spices, and pan-fry into crispy patties.",
-    "funFact": "Iranians usually eat kuku sibzamini inside a sandwich with pickles."
+    "funFact": "Iranians usually eat kuku sibzamini inside a sandwich with pickles.",
+    "it": {
+      "description": "Crocchette di patate dorate e croccanti — lo street food perfetto!",
+      "ingredients": ["Patate", "Uova", "Curcuma", "Sale", "Pepe"],
+      "howToCook": "Schiaccia le patate cotte, mescolale con uova e spezie, forma delle crocchette e friggile in padella.",
+      "funFact": "In Iran si mangia spesso dentro un panino, con tanti sottaceti."
+    }
   },
   {
     "id": 8,
@@ -69,7 +111,13 @@
     "description": "A vegetarian version of classic kotlet — crispy outside, soft inside, packed with veggies.",
     "ingredients": ["Potato", "Carrot", "Peas", "Breadcrumbs", "Egg"],
     "howToCook": "Mix grated vegetables with egg and breadcrumbs, shape into patties, and fry.",
-    "funFact": "Every grandma has a different kotlet recipe — no two are the same!"
+    "funFact": "Every grandma has a different kotlet recipe — no two are the same!",
+    "it": {
+      "description": "La versione vegetariana del famoso kotlet — croccante fuori, morbido dentro, pieno di verdure.",
+      "ingredients": ["Patate", "Carote", "Piselli", "Pangrattato", "Uovo"],
+      "howToCook": "Mescola le verdure grattugiate con uovo e pangrattato, forma delle polpette e friggile.",
+      "funFact": "Ogni nonna ha la sua ricetta del kotlet — nessuna è uguale all’altra!"
+    }
   },
   {
     "id": 9,
@@ -78,6 +126,12 @@
     "description": "A layered saffron rice cake with yogurt and crispy golden crust — fully vegetarian!",
     "ingredients": ["Rice", "Saffron", "Yogurt", "Egg yolk", "Oil"],
     "howToCook": "Mix rice with saffron and yogurt, layer in a pan, and bake until crispy and golden.",
-    "funFact": "The crispy bottom layer (tahdig) is so precious that families fight over it!"
+    "funFact": "The crispy bottom layer (tahdig) is so precious that families fight over it!",
+    "it": {
+      "description": "Un tortino di riso allo zafferano con yogurt e crosta dorata — completamente vegetariano!",
+      "ingredients": ["Riso", "Zafferano", "Yogurt", "Tuorlo d’uovo", "Olio"],
+      "howToCook": "Mescola il riso con zafferano e yogurt, crea degli strati in una teglia e cuoci finché non diventa dorato e croccante.",
+      "funFact": "Lo strato croccante sul fondo (tahdig) è così amato che spesso diventa motivo di piccole lotte familiari!"
+    }
   }
 ]

@@ -1,6 +1,7 @@
 import { View, Text, Image, ScrollView } from "react-native";
 import { useLocalSearchParams } from "expo-router";
 import Layout from "../../components/Layout";
+import { useLang } from "../../context/LanguageContext";
 
 import dishDetails from "../../../data/tables/dishes_details.json";
 import dessertDetails from "../../../data/tables/desserts_details.json";
@@ -12,6 +13,7 @@ import sideImages from "../../../data/images/sideImages";
 
 export default function DetailScreen() {
   const { id, type } = useLocalSearchParams();
+  const { lang } = useLang(); 
 
   const numericId = Number(id);
 
@@ -39,11 +41,18 @@ export default function DetailScreen() {
     return (
       <Layout>
         <Text className="text-darkgreen text-center mt-20">
-          Item not found.
+          {lang === "it" ? "Elemento non trovato." : "Item not found."}
         </Text>
       </Layout>
     );
   }
+
+  const translated = item.it && lang === "it";
+
+  const description = translated ? item.it.description : item.description;
+  const ingredients = translated ? item.it.ingredients : item.ingredients;
+  const howToCook = translated ? item.it.howToCook : item.howToCook;
+  const funFact = translated ? item.it.funFact : item.funFact;
 
   return (
     <Layout>
@@ -73,31 +82,32 @@ export default function DetailScreen() {
           <View className="h-px bg-lightgreen/40 w-full my-4" />
 
           <Text className="text-darkgreen text-lg leading-7 mb-6">
-            {item.description}
+            {description}
           </Text>
 
           <Text className="text-darkgreen text-xl font-semibold mb-2">
-            Ingredients
+            {lang === "it" ? "Ingredienti" : "Ingredients"}
           </Text>
-          {item.ingredients.map((ingredient, index) => (
+          {ingredients.map((ingredient: string, index: number) => (
             <Text key={index} className="text-darkgreen text-base mb-1">
               • {ingredient}
             </Text>
           ))}
 
           <Text className="text-darkgreen text-xl font-semibold mt-6 mb-2">
-            How to Cook
+            {lang === "it" ? "Come si prepara" : "How to Cook"}
           </Text>
           <Text className="text-darkgreen text-base leading-6 mb-6">
-            {item.howToCook}
+            {howToCook}
           </Text>
 
           <View className="bg-lightgreen/20 p-4 rounded-xl mt-2">
             <Text className="text-darkgreen font-semibold mb-1">
-              Fun Fact :
+              {lang === "it" ? "Curiosità :" : "Fun Fact :"}
             </Text>
-            <Text className="text-darkgreen">{item.funFact}</Text>
+            <Text className="text-darkgreen">{funFact}</Text>
           </View>
+
         </View>
       </ScrollView>
     </Layout>

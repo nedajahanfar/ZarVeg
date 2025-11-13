@@ -6,9 +6,11 @@ import ItemCard from "./../components/cards/ItemCard";
 import FilterBar from "./../components/common/FilterBar";
 import dishImages from "../../data/images/dishImages";
 import { router } from "expo-router";
+import { useLang } from "../context/LanguageContext";
 
 export default function DishesScreen() {
   const [selected, setSelected] = useState("All");
+  const { lang } = useLang();  
 
   const filteredDishes =
     selected === "All"
@@ -29,16 +31,20 @@ export default function DishesScreen() {
           alignItems: "center",
         }}
       >
-        {filteredDishes.map((dish) => (
-          <ItemCard
-            key={dish.id}
-            title={dish.name}
-            subtitle={dish.type}
-            tags={dish.tags}
-            image={dishImages[dish.id]}
-            onPress={() => router.push(`/details/dishes/${dish.id}`)}
-          />
-        ))}
+        {filteredDishes.map((dish) => {
+          const translated = lang === "it" ? dish.it : dish; 
+
+          return (
+            <ItemCard
+              key={dish.id}
+              title={translated.name}
+              subtitle={translated.type}
+              tags={translated.tags}
+              image={dishImages[dish.id]}
+              onPress={() => router.push(`/details/dishes/${dish.id}`)}
+            />
+          );
+        })}
       </ScrollView>
     </Layout>
   );

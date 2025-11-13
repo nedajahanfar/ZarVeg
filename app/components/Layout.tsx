@@ -1,13 +1,22 @@
+import { SafeAreaView } from "react-native-safe-area-context";
 import { View } from "react-native";
 import Header from "./common/Header";
 import Footer from "./common/Footer";
 
-export default function Layout({ children }: { children: React.ReactNode }) {
+export default function Layout({ children }: any) {
   return (
-    <View className="flex-1 bg-cream">
+    <SafeAreaView
+      style={{ flex: 1 }}
+      className="bg-cream"
+      edges={["bottom"]}  
+    >
       <Header />
-      <View className="flex-1">{children}</View>
+
+      <View style={{ flex: 1 }}>
+        {children}
+      </View>
+
       <Footer />
-    </View>
+    </SafeAreaView>
   );
 }

@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Kuku Sabzi",
+    "type": "Main Dish",
+    "tags": ["Herbs", "Egg-based", "Nowruz", "Easy"],
+    "search_query": "Kuku Sabzi image"
+  },
+  {
+    "id": 2,
+    "name": "Mirza Ghasemi",
+    "type": "Main Dish",
+    "tags": ["Eggplant", "Smoky", "Garlic", "Recommended"],
+    "search_query": "Mirza Ghasemi image"
+  },
+  {
+    "id": 3,
+    "name": "Ash Reshteh",
+    "type": "Soup",
+    "tags": ["Soup", "Herbs", "Noodles", "Recommended"],
+    "search_query": "Ash Reshteh image"
+  }
+]

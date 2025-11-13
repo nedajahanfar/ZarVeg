@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Mast-o-Khiar",
+    "type": "Side Dish",
+    "tags": ["Yogurt", "Cucumber", "Herbs", "Recommended"]
+  },
+  {
+    "id": 2,
+    "name": "Zeytoon Parvardeh",
+    "type": "Appetizer",
+    "tags": ["Olive", "Pomegranate", "Walnut", "Easy"]
+  },
+  {
+    "id": 3,
+    "name": "Borani Esfenaj",
+    "type": "Side Dish",
+    "tags": ["Spinach", "Yogurt", "Garlic", "Recommended"]
+  }
+]

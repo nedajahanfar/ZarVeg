@@ -35,7 +35,7 @@ export default function CategoryCard({
       style={{
         transform: [{ scale }],
       }}
-      className="bg-cream border border-lightgreen rounded-3xl p-3 shadow-md w-11/12 max-w-sm mb-6"
+      className="bg-white border border-lightgreen rounded-3xl p-3 shadow-md w-11/12 max-w-sm mb-6"
     >
       <Pressable
         onPress={onPress}

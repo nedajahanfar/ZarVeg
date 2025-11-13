@@ -1,23 +1,74 @@
 [
   {
     "id": 1,
-    "description": "Refreshing yogurt dip with diced cucumber and herbs, served cold.",
-    "ingredients": ["Yogurt", "Cucumber", "Mint", "Dill", "Salt"],
-    "howToCook": "Mix yogurt with finely chopped cucumber and herbs, chill before serving.",
-    "funFact": "A staple in Iranian summer meals."
+    "name": "Mast-o-Khiar",
+    "type": "Side Dish",
+    "description": "A refreshing yogurt and cucumber dip, perfect with rice dishes or as a light snack. Cool, creamy, and full of herbs.",
+    "ingredients": ["Yogurt", "Cucumber", "Dried mint", "Raisins", "Walnuts", "Salt"],
+    "howToCook": "Chop the cucumbers finely, mix them with yogurt, dried mint, salt, and crushed walnuts. Add raisins for sweetness if you like.",
+    "funFact": "In summer, some families add rose petals on top — just for beauty!"
   },
   {
     "id": 2,
-    "description": "Northern Iranian olives marinated with pomegranate molasses, garlic, and walnuts.",
-    "ingredients": ["Olives", "Pomegranate Molasses", "Walnuts", "Garlic"],
-    "howToCook": "Blend walnuts and garlic, mix with molasses and olives, and let rest overnight.",
-    "funFact": "Originates from Gilan province."
+    "name": "Zeytoon Parvardeh",
+    "type": "Appetizer",
+    "description": "A flavorful marinated olive dish from northern Iran, made with pomegranate molasses, walnuts, and fragrant herbs.",
+    "ingredients": ["Green olives", "Walnuts", "Pomegranate paste", "Garlic", "Mint", "Cilantro"],
+    "howToCook": "Blend walnuts, garlic, herbs, and pomegranate paste into a thick mixture. Mix with olives and chill before serving.",
+    "funFact": "People in Gilan serve this with fish, but vegetarians eat it as a spread on bread!"
   },
   {
     "id": 3,
-    "description": "A yogurt-based dip with sautéed spinach and garlic.",
+    "name": "Borani Esfenaj",
+    "type": "Side Dish",
+    "description": "A creamy spinach and yogurt dip with garlic. Light, healthy, and delicious as a spread or side dish.",
     "ingredients": ["Spinach", "Yogurt", "Garlic", "Salt", "Pepper"],
-    "howToCook": "Sauté spinach and garlic, mix with yogurt, and serve chilled or warm.",
-    "funFact": null
+    "howToCook": "Cook spinach until soft, chop it, then mix with yogurt and crushed garlic. Season and chill.",
+    "funFact": "Borani dishes date back to the Sassanid Empire — that’s over 1,400 years ago!"
+  },
+  {
+    "id": 4,
+    "name": "Torshi",
+    "type": "Side Dish",
+    "description": "Mixed pickled vegetables soaked in vinegar and herbs. A tangy, crunchy classic found on nearly every Iranian table.",
+    "ingredients": ["Carrots", "Cauliflower", "Garlic", "Celery", "Vinegar", "Spices"],
+    "howToCook": "Chop vegetables, pack tightly in a jar, add garlic and spices, then fill with vinegar. Let rest for weeks.",
+    "funFact": "Some families make a giant jar of torshi that lasts for years — it gets better with age!"
+  },
+  {
+    "id": 5,
+    "name": "Sabzi Khordan",
+    "type": "Side Dish",
+    "description": "A fresh herb platter served with almost every meal — simple, vibrant, and incredibly healthy.",
+    "ingredients": ["Basil", "Mint", "Parsley", "Radish", "Green onion", "Feta cheese", "Walnuts"],
+    "howToCook": "Wash herbs, arrange them neatly with radishes and walnuts. Serve with bread and cheese.",
+    "funFact": "Iranians call this 'the simplest salad' — but meals feel empty without it!"
+  },
+  {
+    "id": 6,
+    "name": "Kashk-o-Kadoo",
+    "type": "Side Dish",
+    "description": "A warm, cozy zucchini dip topped with kashk and fried mint. Comforting and full of flavor.",
+    "ingredients": ["Zucchini", "Onion", "Garlic", "Mint", "Kashk", "Turmeric"],
+    "howToCook": "Sauté onions and garlic, add sliced zucchini and turmeric, cook until soft, then mash and top with kashk and fried mint.",
+    "funFact": "This is the vegetarian sister of 'kashk-e bademjan' — just as tasty!"
+  },
+  {
+    "id": 7,
+    "name": "Hummus",
+    "type": "Side Dish",
+    "description": "A creamy Middle Eastern chickpea dip that is popular all over Iran too — healthy and full of protein.",
+    "ingredients": ["Chickpeas", "Tahini", "Garlic", "Lemon", "Olive oil"],
+    "howToCook": "Blend chickpeas, tahini, garlic, lemon, and salt until smooth. Drizzle with olive oil.",
+    "funFact": "Some Iranians decorate hummus with sumac, turning it pinkish-red!"
+  },
+  {
+    "id": 8,
+    "name": "Mast-o-Bademjan",
+    "type": "Side Dish",
+    "description": "A yogurt and roasted eggplant dip that’s creamy, smoky, and perfect with bread.",
+    "ingredients": ["Eggplant", "Yogurt", "Garlic", "Mint", "Salt"],
+    "howToCook": "Roast eggplants until soft, mash, then mix with yogurt and garlic. Add fried mint on top.",
+    "funFact": "In some regions, they add caramelized onions to make it sweeter."
   }
 ]

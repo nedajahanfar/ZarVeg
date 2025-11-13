@@ -3,18 +3,56 @@
     "id": 1,
     "name": "Mast-o-Khiar",
     "type": "Side Dish",
-    "tags": ["Yogurt", "Cucumber", "Herbs", "Recommended"]
+    "tags": ["Yogurt", "Cucumber", "Herbs"],
+    "search_query": "Mast o Khiar Persian yogurt cucumber dish"
   },
   {
     "id": 2,
     "name": "Zeytoon Parvardeh",
     "type": "Appetizer",
-    "tags": ["Olive", "Pomegranate", "Walnut", "Easy"]
+    "tags": ["Olive", "Walnut", "Pomegranate"],
+    "search_query": "Zeytoon Parvardeh Persian marinated olives"
   },
   {
     "id": 3,
     "name": "Borani Esfenaj",
     "type": "Side Dish",
-    "tags": ["Spinach", "Yogurt", "Garlic", "Recommended"]
+    "tags": ["Spinach", "Yogurt", "Garlic"],
+    "search_query": "Borani Esfenaj Persian spinach yogurt dip"
+  },
+  {
+    "id": 4,
+    "name": "Torshi",
+    "type": "Side Dish",
+    "tags": ["Pickles", "Sour"],
+    "search_query": "Torshi Persian pickles"
+  },
+  {
+    "id": 5,
+    "name": "Sabzi Khordan",
+    "type": "Side Dish",
+    "tags": ["Herbs", "Fresh"],
+    "search_query": "Sabzi Khordan Persian fresh herb platter"
+  },
+  {
+    "id": 6,
+    "name": "Kashk-o-Kadoo",
+    "type": "Side Dish",
+    "tags": ["Zucchini", "Kashk", "Garlic"],
+    "search_query": "Kashk o Kadoo Persian zucchini kashk"
+  },
+  {
+    "id": 7,
+    "name": "Hummus",
+    "type": "Side Dish",
+    "tags": ["Chickpea", "Sesame"],
+    "search_query": "Hummus Middle Eastern dip"
+  },
+  {
+    "id": 8,
+    "name": "Mast-o-Bademjan",
+    "type": "Side Dish",
+    "tags": ["Eggplant", "Yogurt", "Garlic"],
+    "search_query": "Mast o Bademjan Persian eggplant yogurt"
   }
 ]

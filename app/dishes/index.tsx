@@ -4,12 +4,8 @@ import dishes from "../../data/tables/dishes_summary.json";
 import Layout from "./../components/Layout";
 import ItemCard from "./../components/cards/ItemCard";
 import FilterBar from "./../components/common/FilterBar";
-
-const dishImages: Record<number, any> = {
-  1: require("../../assets/dishes/Kuku-sabzi.jpg"),
-  2: require("../../assets/dishes/Mirza-Ghasemi.jpg"),
-  3: require("../../assets/dishes/Ash-Reshte.jpg"),
-};
+import dishImages from "../../data/images/dishImages";
+import { router } from "expo-router";
 
 export default function DishesScreen() {
   const [selected, setSelected] = useState("All");
@@ -40,6 +36,7 @@ export default function DishesScreen() {
             subtitle={dish.type}
             tags={dish.tags}
             image={dishImages[dish.id]}
+            onPress={() => router.push(`/details/dishes/${dish.id}`)}
           />
         ))}
       </ScrollView>

@@ -1,23 +1,74 @@
 [
   {
     "id": 1,
-    "description": "A fragrant saffron rice pudding sweetened with sugar and flavored with rose water.",
-    "ingredients": ["Rice", "Sugar", "Saffron", "Rose Water", "Cinnamon"],
-    "howToCook": "Boil rice with water until soft, add sugar, saffron, and rose water, and simmer until thick.",
-    "funFact": "Often decorated with almonds and served during religious ceremonies."
+    "name": "Sholeh Zard",
+    "type": "Dessert",
+    "description": "A fragrant saffron rice pudding, bright yellow and decorated with cinnamon. Sweet, silky, and comforting.",
+    "ingredients": ["Rice", "Sugar", "Saffron", "Rosewater", "Butter", "Cinnamon"],
+    "howToCook": "Cook rice until soft, add sugar and saffron, then mix in butter and rosewater. Decorate with cinnamon patterns.",
+    "funFact": "Families often write names or meaningful shapes on top using cinnamon!"
   },
   {
     "id": 2,
-    "description": "A smooth pudding made from rice flour and milk, similar to custard.",
-    "ingredients": ["Milk", "Rice Flour", "Sugar", "Cardamom"],
-    "howToCook": "Mix milk and rice flour, heat slowly, add sugar and cardamom until thick and creamy.",
-    "funFact": "Served warm in winter and chilled in summer."
+    "name": "Fereni",
+    "type": "Dessert",
+    "description": "A soft, creamy milk pudding thickened with rice flour. Simple, warm, nostalgic.",
+    "ingredients": ["Milk", "Rice flour", "Sugar", "Rosewater"],
+    "howToCook": "Mix rice flour and milk, cook until thick, sweeten with sugar and rosewater, serve warm.",
+    "funFact": "Many Iranians eat fereni when they’re sick — it’s the ultimate comfort dessert."
   },
   {
     "id": 3,
-    "description": "A sweet treat of dates filled with walnuts and covered with cinnamon flour.",
-    "ingredients": ["Dates", "Walnuts", "Flour", "Cinnamon", "Butter"],
-    "howToCook": "Roast flour in butter, fill dates with walnuts, and coat with the flour mixture.",
-    "funFact": "A specialty from southern Iran often served with tea."
+    "name": "Ranginak",
+    "type": "Dessert",
+    "description": "A date and walnut dessert topped with toasted flour and cinnamon. Rich, soft, and melt-in-your-mouth.",
+    "ingredients": ["Dates", "Walnuts", "Flour", "Butter", "Cinnamon"],
+    "howToCook": "Stuff dates with walnuts, toast flour in butter until golden, pour over the dates, top with cinnamon.",
+    "funFact": "It’s extremely popular in southern Iran, especially in warm climates."
+  },
+  {
+    "id": 4,
+    "name": "Zoolbia Bamieh",
+    "type": "Dessert",
+    "description": "Crispy fried pastries dipped in saffron syrup — sweet, crunchy, and addictive.",
+    "ingredients": ["Flour", "Cornstarch", "Sugar syrup", "Saffron", "Oil"],
+    "howToCook": "Fry zooqlia and bamieh until crisp, then soak in saffron syrup.",
+    "funFact": "Iranian families buy kilograms of this dessert during Ramadan!"
+  },
+  {
+    "id": 5,
+    "name": "Halva",
+    "type": "Dessert",
+    "description": "A rich, warm, sweet saffron dessert made by toasting flour in butter. Deep and delicious.",
+    "ingredients": ["Flour", "Butter", "Sugar syrup", "Saffron", "Rosewater"],
+    "howToCook": "Toast flour in butter until golden, add warm saffron syrup, stir until it becomes a soft dough.",
+    "funFact": "Every city in Iran has its own halva style — some lighter, some darker!"
+  },
+  {
+    "id": 6,
+    "name": "Masghati",
+    "type": "Dessert",
+    "description": "A delicate rosewater jelly with pistachios — soft, shiny, and lightly sweet.",
+    "ingredients": ["Cornstarch", "Sugar", "Water", "Rosewater", "Pistachios"],
+    "howToCook": "Cook cornstarch with sugar and water until thick, then add rosewater and pistachios.",
+    "funFact": "Shiraz city is famous for the most beautiful Masghati blocks."
+  },
+  {
+    "id": 7,
+    "name": "Bastani Sonnati",
+    "type": "Dessert",
+    "description": "The classic Persian saffron ice cream with pistachios and stretchy texture.",
+    "ingredients": ["Milk", "Cream", "Saffron", "Sugar", "Pistachios", "Rosewater"],
+    "howToCook": "Simmer milk with saffron and sugar, freeze while mixing to get stretchy texture, add pistachios.",
+    "funFact": "Traditionally served sandwich-style between two wafers!"
+  },
+  {
+    "id": 8,
+    "name": "Shir Berenj",
+    "type": "Dessert",
+    "description": "A soft, creamy rice pudding with milk and a touch of rosewater.",
+    "ingredients": ["Rice", "Milk", "Sugar", "Rosewater"],
+    "howToCook": "Simmer rice in milk until very soft, then sweeten and add rosewater.",
+    "funFact": "Some people eat it warm, others chilled — both are amazing!"
   }
 ]

@@ -4,12 +4,8 @@ import desserts from "../../data/tables/desserts_summary.json";
 import Layout from "./../components/Layout";
 import ItemCard from "./../components/cards/ItemCard";
 import FilterBar from "./../components/common/FilterBar";
-
-const dessertImages: Record<number, any> = {
-  1: require("../../assets/desserts/shole-zard.gif"),
-  2: require("../../assets/desserts/fereni.jpg"),
-  3: require("../../assets/desserts/ranginak.jpg"),
-};
+import dessertImages from "../../data/images/dessertImages";
+import { router } from "expo-router";
 
 export default function DessertsScreen() {
   const [selected, setSelected] = useState("All");
@@ -33,13 +29,14 @@ export default function DessertsScreen() {
           alignItems: "center",
         }}
       >
-        {filteredDesserts.map((item) => (
+        {filteredDesserts.map((dessert) => (
           <ItemCard
-            key={item.id}
-            title={item.name}
-            subtitle={item.type}
-            tags={item.tags}
-            image={dessertImages[item.id]}
+            key={dessert.id}
+            title={dessert.name}
+            subtitle={dessert.type}
+            tags={dessert.tags}
+            image={dessertImages[dessert.id]}
+            onPress={() => router.push(`/details/desserts/${dessert.id}`)}
           />
         ))}
       </ScrollView>

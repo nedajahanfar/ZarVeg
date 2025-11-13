@@ -4,12 +4,8 @@ import sides from "../../data/tables/sides_summary.json";
 import Layout from "./../components/Layout";
 import ItemCard from "./../components/cards/ItemCard";
 import FilterBar from "./../components/common/FilterBar";
-
-const sideImages: Record<number, any> = {
-  1: require("../../assets/sides/masto-khiar.jpg"),
-  2: require("../../assets/sides/zeyton-parvarde.jpg"),
-  3: require("../../assets/sides/borani-esfenaj.jpg"),
-};
+import sideImages from "../../data/images/sideImages";
+import { router } from "expo-router";
 
 export default function SidesScreen() {
   const [selected, setSelected] = useState("All");
@@ -33,13 +29,14 @@ export default function SidesScreen() {
           alignItems: "center",
         }}
       >
-        {filteredSides.map((item) => (
+        {filteredSides.map((side) => (
           <ItemCard
-            key={item.id}
-            title={item.name}
-            subtitle={item.type}
-            tags={item.tags}
-            image={sideImages[item.id]}
+            key={side.id}
+            title={side.name}
+            subtitle={side.type}
+            tags={side.tags}
+            image={sideImages[side.id]}
+            onPress={() => router.push(`/details/sides/${side.id}`)}
           />
         ))}
       </ScrollView>

@@ -1,23 +1,83 @@
 [
   {
     "id": 1,
-    "description": "A herb-filled omelette packed with parsley, dill, and cilantro — a Nowruz favorite that’s naturally vegetarian.",
+    "name": "Kuku Sabzi",
+    "type": "Main Dish",
+    "description": "A herb-packed Persian omelette made with lots of fresh greens. Light, flavorful, and a Nowruz favorite.",
     "ingredients": ["Parsley", "Dill", "Cilantro", "Eggs", "Walnuts", "Garlic"],
-    "howToCook": "Chop herbs finely and mix with beaten eggs, garlic, and walnuts. Fry in oil until golden.",
-    "funFact": "Traditionally served during Persian New Year for its green color symbolizing renewal."
+    "howToCook": "Chop the herbs finely and mix them with beaten eggs, garlic, and crushed walnuts. Pour into a pan and fry until golden on both sides.",
+    "funFact": "Its bright green color symbolizes rebirth and is traditionally served at Persian New Year."
   },
   {
     "id": 2,
-    "description": "A smoky eggplant and tomato dish from northern Iran, made with garlic and sometimes eggs.",
-    "ingredients": ["Eggplant", "Tomato", "Garlic", "Eggs", "Turmeric"],
-    "howToCook": "Roast eggplants until soft, mix with fried garlic and tomatoes, then add eggs and stir until cooked.",
-    "funFact": "Named after a 19th-century governor of Rasht who first created the dish."
+    "name": "Mirza Ghasemi",
+    "type": "Main Dish",
+    "description": "A smoky eggplant dish from northern Iran made with roasted eggplant, tomato, and lots of garlic.",
+    "ingredients": ["Eggplant", "Tomatoes", "Garlic", "Eggs", "Turmeric"],
+    "howToCook": "Roast eggplants until soft, mash them, then mix with fried garlic and tomatoes. Add eggs and stir until combined.",
+    "funFact": "Its creator was a governor in Rasht whose name became the dish’s title."
   },
   {
     "id": 3,
-    "description": "A thick herb and noodle soup with beans, lentils, and greens, topped with kashk (fermented whey).",
+    "name": "Ash Reshteh",
+    "type": "Soup",
+    "description": "A comforting herb and noodle soup with beans, lentils, and greens. Finished with fried mint and creamy kashk.",
     "ingredients": ["Noodles", "Beans", "Lentils", "Spinach", "Parsley", "Kashk"],
-    "howToCook": "Cook beans and lentils, add herbs and noodles, then top with fried onion and kashk before serving.",
-    "funFact": "A symbol of good luck, often served on Persian New Year’s Eve."
+    "howToCook": "Cook lentils and beans, then add herbs and noodles. Serve topped with caramelized onions, garlic, mint, and kashk.",
+    "funFact": "Often eaten before big life events — from Nowruz to exams — for good luck!"
+  },
+  {
+    "id": 4,
+    "name": "Kashk-e Bademjan",
+    "type": "Appetizer",
+    "description": "A creamy eggplant dip topped with kashk, fried mint, and crispy onions. A vegetarian classic.",
+    "ingredients": ["Eggplant", "Onion", "Garlic", "Mint", "Kashk"],
+    "howToCook": "Fry or roast eggplants, mash them, and mix with garlic. Top with kashk, fried onions, and mint.",
+    "funFact": "This dish varies from region to region — some make it sweet, others extra tangy."
+  },
+  {
+    "id": 5,
+    "name": "Adasi",
+    "type": "Main Dish",
+    "description": "A cozy lentil stew that’s quick, filling, and perfect for breakfast or chilly evenings.",
+    "ingredients": ["Lentils", "Turmeric", "Potato", "Butter", "Salt"],
+    "howToCook": "Cook lentils with potato and turmeric until soft. Add butter or oil at the end for extra richness.",
+    "funFact": "It’s one of the first dishes Iranian kids learn to cook because it's impossible to mess up!"
+  },
+  {
+    "id": 6,
+    "name": "Dal Adas",
+    "type": "Main Dish",
+    "description": "A Persian–Indian fusion lentil curry with a spicy kick and warm flavors.",
+    "ingredients": ["Red lentils", "Onion", "Tomato paste", "Chili", "Garlic"],
+    "howToCook": "Sauté onions and garlic, add lentils and spices, then simmer until creamy.",
+    "funFact": "This dish is especially popular in southern Iran near the Persian Gulf."
+  },
+  {
+    "id": 7,
+    "name": "Kuku Sibzamini",
+    "type": "Snack",
+    "description": "Crispy golden potato patties — the ultimate street food or picnic snack!",
+    "ingredients": ["Potatoes", "Eggs", "Turmeric", "Salt", "Pepper"],
+    "howToCook": "Mash cooked potatoes, mix with eggs and spices, and pan-fry into crispy patties.",
+    "funFact": "Iranians usually eat kuku sibzamini inside a sandwich with pickles."
+  },
+  {
+    "id": 8,
+    "name": "Vegetable Kotlet",
+    "type": "Main Dish",
+    "description": "A vegetarian version of classic kotlet — crispy outside, soft inside, packed with veggies.",
+    "ingredients": ["Potato", "Carrot", "Peas", "Breadcrumbs", "Egg"],
+    "howToCook": "Mix grated vegetables with egg and breadcrumbs, shape into patties, and fry.",
+    "funFact": "Every grandma has a different kotlet recipe — no two are the same!"
+  },
+  {
+    "id": 9,
+    "name": "Tahchin (Vegetarian)",
+    "type": "Rice Dish",
+    "description": "A layered saffron rice cake with yogurt and crispy golden crust — fully vegetarian!",
+    "ingredients": ["Rice", "Saffron", "Yogurt", "Egg yolk", "Oil"],
+    "howToCook": "Mix rice with saffron and yogurt, layer in a pan, and bake until crispy and golden.",
+    "funFact": "The crispy bottom layer (tahdig) is so precious that families fight over it!"
   }
 ]
